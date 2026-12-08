@@ -15,7 +15,18 @@
 | 4 | 캔 | 146 | 97.01% |
 | 5 | 일반 플라스틱 | 122 | 95.87% |
 
-[클래스별 정밀도·재현율·AP](reports/test_per_class.json) · [테스트 혼동 행렬](reports/test_confusion_matrix.png) · [검증에서 선택한 에포크](reports/validation_selected.json) · [에포크별 학습 기록](reports/training_curve.csv)
+[클래스별 정밀도·재현율·AP](reports/test_per_class.json) · [최저 클래스 AP@50으로 선택한 에포크](reports/validation_selected.json) · [에포크별 학습 기록](reports/training_curve.csv)
+
+### 2026년 12월 7일 학습의 혼동 행렬
+
+추가 학습 `recycle6_5k_plus96`은 23에포크에서 끝났다. 학습 종료 시 Ultralytics가 자동 검증한 모델과 프로젝트 기준으로 최종 테스트한 모델은 선택 기준이 달랐다.
+
+| 구분 | 체크포인트와 선택 기준 | 평가 데이터 | 혼동 행렬 |
+|---|---|---|---|
+| 학습 종료 시 검증 | 17에포크 `best.pt` · Ultralytics가 선택 | 검증 981장, 정답 객체 891개 | [건수](reports/validation_confusion_matrix.png) · [정규화](reports/validation_confusion_matrix_normalized.png) |
+| 최종 테스트 | 15에포크 `best_min_ap50.pt` · 검증에서 최저 클래스 AP@50이 가장 높았던 모델 | 테스트 977장, 정답 객체 869개 | [건수](reports/test_confusion_matrix.png) · [정규화](reports/test_confusion_matrix_normalized.png) |
+
+검증 그림은 `six5000/runs/recycle6_5k_plus96/`, 테스트 그림은 `six5000/runs/recycle6_5k_plus96_test/`에서 가져왔다. 테스트 mAP@50 **96.29%**는 15에포크 모델의 측정값이다. 행렬의 가로축은 정답, 세로축은 예측이다. 예를 들어 최종 테스트 그림에서 정답이 캔이고 예측이 유리인 칸의 값은 7이다.
 
 ## 로컬 학습과 테스트
 
