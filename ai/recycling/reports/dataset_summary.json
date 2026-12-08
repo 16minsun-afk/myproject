@@ -1,0 +1,76 @@
+{
+  "dataset_sha256": "cb6aee972e3c13b23249f097b7f7ac6be61bb853c954da9c1d525b7166c0535d",
+  "reference_yaml_sha256": "183056beabe8d5af1520699d0f648aee4741b0cc6a2ea037dea4dccaa2d4bb44",
+  "target_positive_train_images_per_class": 5000,
+  "seed": 42,
+  "classes": [
+    "pet_bottle",
+    "glass",
+    "plastic_film",
+    "paper",
+    "can",
+    "plastic_other"
+  ],
+  "splits": {
+    "train": {
+      "images": 27967,
+      "positive_photos": [
+        5000,
+        5000,
+        5000,
+        5000,
+        5000,
+        5000
+      ],
+      "boxes": [
+        7451,
+        7647,
+        6401,
+        8050,
+        6107,
+        6281
+      ],
+      "background_images": 256
+    },
+    "val": {
+      "images": 981,
+      "positive_photos": [
+        143,
+        152,
+        150,
+        156,
+        146,
+        98
+      ],
+      "boxes": [
+        143,
+        152,
+        150,
+        156,
+        146,
+        144
+      ],
+      "background_images": 137
+    },
+    "test": {
+      "images": 977,
+      "positive_photos": [
+        143,
+        152,
+        150,
+        156,
+        146,
+        88
+      ],
+      "boxes": [
+        143,
+        152,
+        150,
+        156,
+        146,
+        122
+      ],
+      "background_images": 142
+    }
+  }
+}

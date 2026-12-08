@@ -1,0 +1,10 @@
+train: images/train
+val: images/val
+test: images/test
+nc: 5
+names:
+- pet_bottle
+- glass
+- plastic_film
+- paper
+- can
