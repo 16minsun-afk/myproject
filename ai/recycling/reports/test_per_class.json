@@ -1,0 +1,76 @@
+{
+  "target_AP50": 0.85,
+  "measured_mAP50": 0.9629303217729653,
+  "all_classes_measured": true,
+  "overall_target_met": true,
+  "every_class_target_met": true,
+  "split": "test",
+  "images": 977,
+  "per_class": [
+    {
+      "class_id": 0,
+      "name": "pet_bottle",
+      "instances": 143,
+      "precision": 0.9230665848310314,
+      "recall": 0.916083916083916,
+      "AP50": 0.9600451406364207,
+      "AP50_95": 0.858597553658741,
+      "status": "pass"
+    },
+    {
+      "class_id": 1,
+      "name": "glass",
+      "instances": 152,
+      "precision": 0.9519455824249828,
+      "recall": 0.9123007330233894,
+      "AP50": 0.9704796809231696,
+      "AP50_95": 0.9172414154626753,
+      "status": "pass"
+    },
+    {
+      "class_id": 2,
+      "name": "plastic_film",
+      "instances": 150,
+      "precision": 0.9457570110081612,
+      "recall": 0.9299079429112966,
+      "AP50": 0.9707457998797809,
+      "AP50_95": 0.926767330996595,
+      "status": "pass"
+    },
+    {
+      "class_id": 3,
+      "name": "paper",
+      "instances": 156,
+      "precision": 0.8675677631196719,
+      "recall": 0.9238675784392614,
+      "AP50": 0.9474986634051739,
+      "AP50_95": 0.9190565857039761,
+      "status": "pass"
+    },
+    {
+      "class_id": 4,
+      "name": "can",
+      "instances": 146,
+      "precision": 0.9390413119554002,
+      "recall": 0.9496063796816486,
+      "AP50": 0.970088996698088,
+      "AP50_95": 0.9196210368949588,
+      "status": "pass"
+    },
+    {
+      "class_id": 5,
+      "name": "plastic_other",
+      "instances": 122,
+      "precision": 0.9213947060608652,
+      "recall": 0.9262295081967213,
+      "AP50": 0.9587236490951591,
+      "AP50_95": 0.905820390824738,
+      "status": "pass"
+    }
+  ],
+  "weights_sha256": "f9b7dce898da76271a2cdbf0abf6db92ca855632e8d4669b430b1e08167a7923",
+  "dataset_sha256": "cb6aee972e3c13b23249f097b7f7ac6be61bb853c954da9c1d525b7166c0535d",
+  "imgsz": 640,
+  "fixed_canvas": true,
+  "all_5000": true
+}

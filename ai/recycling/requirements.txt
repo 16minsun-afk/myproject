@@ -1,0 +1,9 @@
+# Install the CUDA-enabled torch and torchvision for the laptop before using a new venv.
+ultralytics==8.4.176
+PyYAML==6.0.3
+Pillow==12.3.0
+numpy==2.5.2
+filelock==3.32.3
+# Dataset assembly, near-duplicate detection, and balanced selection.
+opencv-python==5.0.0.93
+scipy==1.18.1
